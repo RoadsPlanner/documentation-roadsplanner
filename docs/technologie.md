@@ -20,6 +20,9 @@ Léa a un téléphone presque plein et désinstalle des applications avant chaqu
 
 C'est le point le plus important pour nos utilisateurs. Une PWA installée garde ses données dans le navigateur, ce qui permet de consulter son voyage sans réseau. La limite est que l'envoi des données vers le serveur se fait quand on rouvre l'application, et pas en arrière-plan. Pour un road trip c'est suffisant, à condition de bien l'indiquer à l'utilisateur, par exemple avec un indicateur de synchronisation.
 
+!!! note "Décision pour la première release"
+    Le mode hors ligne n'a pas été retenu pour la première release, en accord avec l'enseignante. La PWA reste installable, mais elle ne garde aucune donnée de voyage dans le navigateur : sans réseau, elle affiche un écran « Pas de connexion Internet ». Le choix de la PWA garde ouverte la possibilité d'ajouter le hors ligne dans une version suivante.
+
 ### Le temps de développement
 
 Une PWA se développe avec les outils habituels du web. Il n'y a pas de nouveau langage à apprendre ni d'émulateurs à installer, ce qui nous permet d'avoir un premier écran fonctionnel rapidement et de passer plus de temps sur les fonctionnalités.
@@ -34,4 +37,4 @@ Le choix de la PWA a aussi des inconvénients, que nous avons jugés acceptables
 
 ## Conclusion
 
-Au terme de notre analyse, la PWA s'est imposée comme la solution la plus adaptée pour RoadsPlanner. Elle répond aux besoins de nos personas (préparer sur ordinateur, consulter sur téléphone, partager par un simple lien, fonctionner hors ligne) tout en restant légère et rapide à mettre en place. Les limites de la PWA concernent surtout l'accès au matériel du téléphone, ce qui n'est pas au cœur de notre application.
+Au terme de notre analyse, la PWA s'est imposée comme la solution la plus adaptée pour RoadsPlanner. Elle répond aux besoins de nos personas (préparer sur ordinateur, consulter sur téléphone, partager par un simple lien, et à terme fonctionner hors ligne) tout en restant légère et rapide à mettre en place. Les limites de la PWA concernent surtout l'accès au matériel du téléphone, ce qui n'est pas au cœur de notre application.

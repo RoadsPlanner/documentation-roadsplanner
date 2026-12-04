@@ -104,7 +104,9 @@ Les données ne doivent pas être gardées indéfiniment. Il faudra définir une
 
 ### Les données hors ligne et le stockage dans le navigateur
 
-Comme c'est une PWA, une partie des données est enregistrée dans le navigateur du téléphone ou de l'ordinateur pour fonctionner sans réseau. Ces données doivent être effacées quand l'utilisateur se déconnecte, surtout s'il utilise un appareil partagé.
+Une PWA peut enregistrer une partie des données dans le navigateur du téléphone ou de l'ordinateur pour fonctionner sans réseau. Ces données doivent alors être effacées quand l'utilisateur se déconnecte, surtout s'il utilise un appareil partagé.
+
+Pour l'instant, RoadsPlanner n'a pas de mode hors ligne : aucune donnée de voyage n'est gardée dans le navigateur. Seuls le cookie de session et les fichiers de l'interface (pour installer l'application) y sont stockés. Ces règles s'appliqueront si le hors ligne est ajouté plus tard.
 
 Les règles sur les cookies s'appliquent aussi au stockage local du navigateur. Ce qui est strictement nécessaire au fonctionnement (session, données hors ligne) ne demande pas de consentement. En revanche, des outils de statistiques ou de publicité en demanderaient un.
 
